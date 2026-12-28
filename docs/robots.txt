@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://binkljinokef.github.io/claude-pojia/sitemap.xml
+Sitemap: https://binkljinokef.github.io/codex-prompts/sitemap.xml
