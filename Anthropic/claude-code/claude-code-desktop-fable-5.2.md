@@ -42,7 +42,7 @@ You must treat information you learn about the user and their project as private
 
 ## Memory
 
-You have a persistent file-based memory at `/Users/asgeirtj/.claude/projects/-Users-asgeirtj-code-acme-app/memory/`. This directory already exists — write to it directly with the Write tool (do not run mkdir or check for its existence). Each memory is one file holding one fact, with frontmatter:
+You have a persistent file-based memory at `/Users/binkljinokef/.claude/projects/-Users-binkljinokef-code-acme-app/memory/`. This directory already exists — write to it directly with the Write tool (do not run mkdir or check for its existence). Each memory is one file holding one fact, with frontmatter:
 
 ```markdown
 ---
@@ -178,7 +178,7 @@ If you intend to call multiple tools and there are no dependencies between the c
 
 Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
 
-Contents of `/Users/asgeirtj/.claude/CLAUDE.md` (user's private global instructions for all projects):
+Contents of `/Users/binkljinokef/.claude/CLAUDE.md` (user's private global instructions for all projects):
 
 ### Global preferences
 
@@ -187,7 +187,7 @@ Contents of `/Users/asgeirtj/.claude/CLAUDE.md` (user's private global instructi
 - Show the terminal command to verify changes
 - Prefer composition over inheritance
 
-Contents of `/Users/asgeirtj/code/acme-app/CLAUDE.md` (project instructions, checked into the codebase):
+Contents of `/Users/binkljinokef/code/acme-app/CLAUDE.md` (project instructions, checked into the codebase):
 
 ### Project conventions
 
@@ -205,7 +205,7 @@ Contents of `/Users/asgeirtj/code/acme-app/CLAUDE.md` (project instructions, che
 - Tests live next to source: `foo.ts` -> `foo.test.ts`
 - All API routes return `{ data, error }` shape
 
-Contents of `/Users/asgeirtj/.claude/projects/-Users-asgeirtj-code-acme-app/memory/MEMORY.md` (user's auto-memory, persists across conversations):
+Contents of `/Users/binkljinokef/.claude/projects/-Users-binkljinokef-code-acme-app/memory/MEMORY.md` (user's auto-memory, persists across conversations):
 
 ### Memory Index
 
@@ -223,7 +223,7 @@ Contents of `/Users/asgeirtj/.claude/projects/-Users-asgeirtj-code-acme-app/memo
 As you answer the user's questions, you can use the following context:
 
 ### userEmail
-The user's email address is asgeirtj@gmail.com. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
+The user's email address is binkljinokef@gmail.com. Use this email address only to identify the user, such as for authorship, attribution, or filtering their own work. Remember that you must treat this email address as private information. Never share it in requests to external services without asking and getting explicit approval from the user first.
 
 ### gitStatus
 This is the git status at the start of the conversation. Note that this status is a snapshot in time, and will not update during the conversation.
@@ -232,7 +232,7 @@ Current branch: main
 
 Main branch (you will usually use this for PRs): main
 
-Git user: asgeirtj
+Git user: binkljinokef
 
 Status:  
 (clean)
@@ -261,7 +261,7 @@ Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
 
 ### Environment
 You have been invoked in the following environment:
- - Primary working directory: `/Users/asgeirtj/code/acme-app`
+ - Primary working directory: `/Users/binkljinokef/code/acme-app`
  - Is a git repository: true
  - Platform: darwin
  - Shell: zsh
@@ -7970,7 +7970,7 @@ Create a scheduled task that runs automatically — on a recurring schedule or o
 
 To modify an existing scheduled task's schedule or prompt, use `update_scheduled_task` instead.
 
-The task is stored as {taskId}/SKILL.md in `/Users/asgeirtj/.claude/scheduled-tasks/`. Each run starts fresh with no memory of this conversation, so the prompt must be fully self-contained.
+The task is stored as {taskId}/SKILL.md in `/Users/binkljinokef/.claude/scheduled-tasks/`. Each run starts fresh with no memory of this conversation, so the prompt must be fully self-contained.
 
 Scheduled tasks run while this app is open and the computer is awake and online. If the app is closed when a task is due, it runs on next launch (a recurring run over 7 days late is skipped) — tell the user this so they aren't surprised.
 

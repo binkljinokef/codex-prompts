@@ -17,4 +17,4 @@ The full system prompt of Codex, OpenAI's coding agent, for each model, with its
 | GPT-6 Astra | [GPT-6-Astra Codex system prompt](gpt-6-astra.md) · [Sol](gpt-6-sol.md) · [Luna](gpt-6-luna.md) | December 13, 2026 |
 | GPT-5.6 Codex | [Codex GPT-5.6 system prompt (Terra/Luna)](gpt-5.6.md) | July 27, 2026 |
 
-More system prompts: [system_prompts_leaks](../../README.md)
+More system prompts: [codex-prompts](../../README.md)

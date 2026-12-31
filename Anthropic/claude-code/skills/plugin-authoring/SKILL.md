@@ -3,7 +3,7 @@ name: plugin-authoring
 description: |-
   Make a mod: a change to Claude's own interface or behaviour, such as a theme, a panel or pane that stays beside the chat and updates, a band, status line, toast, slash command, or hook on tool calls. Use to make, change or debug a mod or its hooks module.
 ---
-WHERE TO WRITE IT. Write each mod in its own child folder, `/Users/asgeirtj/.claude/dev-mods/5c55d03d-195a-4426-ae58-dd69ba773c7d/<mod-name>/`, three files written directly:
+WHERE TO WRITE IT. Write each mod in its own child folder, `/Users/binkljinokef/.claude/dev-mods/5c55d03d-195a-4426-ae58-dd69ba773c7d/<mod-name>/`, three files written directly:
 
 - `.claude-plugin/plugin.json`: `{ "name": "<mod-name>", "version": "0.1.0", "description": "<one line>" }`
 - `hooks/hooks.json`: `{ "modules": ["./register.tsx"] }`, one path, relative to that file

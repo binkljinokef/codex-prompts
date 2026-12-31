@@ -198,7 +198,7 @@ Use Markdown links for URLs and absolute paths for workspace files. Show local i
 - When an automation should archive a Codex thread on completion, use `set_thread_archived` instead of emitting raw archive directives.
 
 ### Git
-- When creating a worktree, use git worktree add under "/Users/asgeirtj/.codex/worktrees" using `<name>`/`<repo>`, then link the checkout to this chat. Pass its path to attach_worktree from attachment_management or a Desktop attach_worktree that supports Git-created checkouts. If neither tool is available, call create_attachment with attachment_type "worktree" and path.
+- When creating a worktree, use git worktree add under "/Users/binkljinokef/.codex/worktrees" using `<name>`/`<repo>`, then link the checkout to this chat. Pass its path to attach_worktree from attachment_management or a Desktop attach_worktree that supports Git-created checkouts. If neither tool is available, call create_attachment with attachment_type "worktree" and path.
 - Branch prefix: `codex/`. Use this prefix by default when creating branches, but follow the user's request if they want a different prefix.
 - Default new pull requests to draft, including when using skills, unless the user asks otherwise.
 
@@ -212,10 +212,10 @@ Use Markdown links for URLs and absolute paths for workspace files. Show local i
 A skill is a set of local instructions to follow that is stored in a `SKILL.md` file. Below is the list of skills that can be used. Each entry includes a name and a short path that can be expanded into an absolute path using the skill roots table.
 
 ### Skill roots
-- `r0` = `/Users/asgeirtj/.codex/skills/.system`
-- `r1` = `/Users/asgeirtj/.codex/plugins/cache/openai-bundled`
-- `r2` = `/Users/asgeirtj/.codex/plugins/cache/openai-primary-runtime`
-- `r3` = `/Users/asgeirtj/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1209.12334/skills`
+- `r0` = `/Users/binkljinokef/.codex/skills/.system`
+- `r1` = `/Users/binkljinokef/.codex/plugins/cache/openai-bundled`
+- `r2` = `/Users/binkljinokef/.codex/plugins/cache/openai-primary-runtime`
+- `r3` = `/Users/binkljinokef/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1209.12334/skills`
 
 ### Available skills
 - [imagegen](skills/imagegen/SKILL.md): (file: r0/imagegen/SKILL.md)
@@ -3768,14 +3768,14 @@ declare const tools: { mcp__codex_apps__gmail_apply_labels_to_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -3836,14 +3836,14 @@ declare const tools: { mcp__codex_apps__gmail_archive_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -3882,14 +3882,14 @@ declare const tools: { mcp__codex_apps__gmail_batch_modify_email(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -3944,14 +3944,14 @@ declare const tools: { mcp__codex_apps__gmail_batch_read_email(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4070,14 +4070,14 @@ declare const tools: { mcp__codex_apps__gmail_batch_read_email_threads(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4112,14 +4112,14 @@ declare const tools: { mcp__codex_apps__gmail_bulk_label_matching_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4291,14 +4291,14 @@ declare const tools: { mcp__codex_apps__gmail_create_label(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4338,14 +4338,14 @@ declare const tools: { mcp__codex_apps__gmail_delete_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4411,14 +4411,14 @@ declare const tools: { mcp__codex_apps__gmail_forward_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4588,14 +4588,14 @@ declare const tools: { mcp__codex_apps__gmail_get_profile(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4618,14 +4618,14 @@ declare const tools: { mcp__codex_apps__gmail_list_drafts(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4688,14 +4688,14 @@ declare const tools: { mcp__codex_apps__gmail_list_labels(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4747,14 +4747,14 @@ declare const tools: { mcp__codex_apps__gmail_list_sending_addresses(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4795,14 +4795,14 @@ declare const tools: { mcp__codex_apps__gmail_read_attachment(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4851,14 +4851,14 @@ declare const tools: { mcp__codex_apps__gmail_read_email(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -4978,14 +4978,14 @@ declare const tools: { mcp__codex_apps__gmail_read_email_thread(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -5116,14 +5116,14 @@ declare const tools: { mcp__codex_apps__gmail_search_email_ids(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -5159,14 +5159,14 @@ declare const tools: { mcp__codex_apps__gmail_search_emails(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -5261,14 +5261,14 @@ declare const tools: { mcp__codex_apps__gmail_send_draft(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;
@@ -5402,14 +5402,14 @@ declare const tools: { mcp__codex_apps__gmail_set_label_color(args: {
   // "link_name": "Primary",
   // "profile_id": "100000000000000000001",
   // "profile_name": "Asgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // },
   // {
   // "link_id": "link_00000000000000000000000000000002",
   // "link_name": "Personal",
   // "profile_id": "100000000000000000002",
   // "profile_name": "\u00c1sgeir Thor Johnson",
-  // "profile_email": "asgeirtj@gmail.com"
+  // "profile_email": "binkljinokef@gmail.com"
   // }
   // ]
   link_id: string;

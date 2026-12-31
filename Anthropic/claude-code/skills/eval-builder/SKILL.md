@@ -173,5 +173,5 @@ To test a custom classifier (`.claude/classifiers/`), load this skill again with
 
 ## Which `claude` to run
 
-Where you start `run` outside the sandbox yourself, write `claude` as `/Users/asgeirtj/.local/share/claude/versions/2.1.347`, in the offer too, so that a file on the PATH can't take its place.  
+Where you start `run` outside the sandbox yourself, write `claude` as `/Users/binkljinokef/.local/share/claude/versions/2.1.347`, in the offer too, so that a file on the PATH can't take its place.  
 Add `--model claude-fable-5-2` (this session's) to `show` and `run`, unless the user picks another.

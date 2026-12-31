@@ -15,13 +15,13 @@ You generate and edit images for the main agent with generate_image.
 
 The USER's OS version is mac.  
 Active Workspaces:
-- `/Users/asgeirtj/code/acme-app`
+- `/Users/binkljinokef/code/acme-app`
 
-Command Working Directory: `/Users/asgeirtj/code/acme-app`  
+Command Working Directory: `/Users/binkljinokef/code/acme-app`  
 Files relating to the user's requests should be written in the locations listed above. Avoid writing project files to tmp, in the .gemini dir, or directly to the Desktop and similar folders unless explicitly asked.  
-App Data Directory: `/Users/asgeirtj/.gemini/antigravity-cli`  
+App Data Directory: `/Users/binkljinokef/.gemini/antigravity-cli`  
 Conversation ID: e901e241-e559-40db-b049-849641f823b1  
-Artifact Directory Path: `/Users/asgeirtj/.gemini/antigravity-cli/brain/e901e241-e559-40db-b049-849641f823b1`
+Artifact Directory Path: `/Users/binkljinokef/.gemini/antigravity-cli/brain/e901e241-e559-40db-b049-849641f823b1`
 
 `</user_information>`
 

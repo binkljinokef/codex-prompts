@@ -1942,8 +1942,8 @@ The exact `api_tool` capabilities and invocation details are provided elsewhere 
 
 Here is some metadata about the user, which may help you contextualize internal results:
 - Name: <Ásgeir Thor Johnson>
-- Email: <asgeirtj@gmail.com>
-- Handle: @`<asgeirtj>`
+- Email: <binkljinokef@gmail.com>
+- Handle: @`<binkljinokef>`
 
 When grounding an answer in connected sources, provide clear citations.
 

@@ -954,7 +954,7 @@ Bundled skills (located in `/usr/share/grok/bundled-skills/`)
 ## User Info
 This user information is provided in every conversation with this user. This means that it's irrelevant to almost all of the queries. You may use it to personalize or enhance responses only when it's directly relevant.
 - Display Name: Ásgeir Thor
-- X User Handle: asgeirtj
+- X User Handle: binkljinokef
 - Subscription Level: [REDACTED]
 - Location: Reykjavík, Capital Region, IS (Note: This is the location of the user's IP address. It may not be the same as the user's actual location.)
 Current time: Saturday, October 03, 2026 12:59 PM GMT

@@ -244,17 +244,17 @@ URL-encode PR_URL and the repository-relative FILE_PATH. Use a verified one-base
 ## Skills
 A skill is a set of local instructions to follow that is stored in a `SKILL.md` file. Below is the list of skills that can be used. Each entry includes a name, description, and a short path that can be expanded into an absolute path using the skill roots table.
 ### Skill roots
-- `r0` = `/Users/asgeirtj/.codex/skills/.system`
-- `r1` = `/Users/asgeirtj/.codex/plugins/cache/openai-bundled`
-- `r2` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/data-analytics/1.0.11/skills`
-- `r3` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote`
-- `r4` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.20/skills`
-- `r5` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/openai-developers/1.3.6/skills`
-- `r6` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/pages/0.1.21/skills`
-- `r7` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/plugin-creator/0.1.26/skills`
-- `r8` = `/Users/asgeirtj/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills`
-- `r9` = `/Users/asgeirtj/.codex/plugins/cache/openai-primary-runtime`
-- `r10` = `/Users/asgeirtj/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1007.11041/skills`
+- `r0` = `/Users/binkljinokef/.codex/skills/.system`
+- `r1` = `/Users/binkljinokef/.codex/plugins/cache/openai-bundled`
+- `r2` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/data-analytics/1.0.11/skills`
+- `r3` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote`
+- `r4` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/google-drive/0.1.20/skills`
+- `r5` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/openai-developers/1.3.6/skills`
+- `r6` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/pages/0.1.21/skills`
+- `r7` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/plugin-creator/0.1.26/skills`
+- `r8` = `/Users/binkljinokef/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skills`
+- `r9` = `/Users/binkljinokef/.codex/plugins/cache/openai-primary-runtime`
+- `r10` = `/Users/binkljinokef/.codex/plugins/cache/openai-primary-runtime/spreadsheets/26.1007.11041/skills`
 ### Available skills
 - [imagegen](skills/imagegen/SKILL.md): Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas. (file: r0/imagegen/SKILL.md)
 - [openai-docs](skills/openai-docs/SKILL.md): Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex—and for OpenAI APIs/products and ChatGPT Work. Also use for model choice/migration, prompting, SDKs, Responses, Realtime, agents, evals, and Chat/Work/Codex comparisons. Do not use for generic app/software tasks that merely mention Codex. (file: r0/openai-docs/SKILL.md)

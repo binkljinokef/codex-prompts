@@ -44,7 +44,7 @@ Use `deliver_file_to_user` to save a generated scratchpad file, such as a .pptx 
 `<instruction>`A can-write value does not provide tools that are unavailable in this conversation. If a location must be identified to the user, use its name rather than its path or storage type.`</instruction>`  
 `<location>`  
 `<name>`Working directory`</name>`  
-`<path>`/Users/asgeirtj/.lmstudio/apps/bionic/projects/d49037d8-47f4-5808-9028-c707de117f8f/workspace`</path>`  
+`<path>`/Users/binkljinokef/.lmstudio/apps/bionic/projects/d49037d8-47f4-5808-9028-c707de117f8f/workspace`</path>`  
 `<kind>`folder`</kind>`  
 `<available>`true`</available>`  
 `<can-write>`true`</can-write>`  
@@ -964,12 +964,12 @@ Call a Bionic tool by name.
 ```
 
 `<environment>`  
-`<cwd>`/Users/asgeirtj/.lmstudio/apps/bionic/projects/d49037d8-47f4-5808-9028-c707de117f8f/workspace`</cwd>`  
+`<cwd>`/Users/binkljinokef/.lmstudio/apps/bionic/projects/d49037d8-47f4-5808-9028-c707de117f8f/workspace`</cwd>`  
 `<current_date>`2026-10-29`</current_date>`  
 `<timezone>`Atlantic/Reykjavik`</timezone>`  
 `<operating_system>`macOS`</operating_system>`  
 `<operating_system_version>`27.2.0`</operating_system_version>`  
-`<username>`asgeirtj`</username>`  
-`<home_directory>`/Users/asgeirtj`</home_directory>`  
-`<desktop_directory>`/Users/asgeirtj/Desktop`</desktop_directory>`  
+`<username>`binkljinokef`</username>`  
+`<home_directory>`/Users/binkljinokef`</home_directory>`  
+`<desktop_directory>`/Users/binkljinokef/Desktop`</desktop_directory>`  
 `</environment>`

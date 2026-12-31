@@ -85,7 +85,7 @@ The run ends with a comparison. Copy it. If it says Unreliable, or Chance isn't 
 
 ## Which `claude` to run
 
-Where you start `run` outside the sandbox yourself, write `claude` as `/Users/asgeirtj/.local/share/claude/versions/2.1.347`, in the offer too, so that a file on the PATH can't take its place.
+Where you start `run` outside the sandbox yourself, write `claude` as `/Users/binkljinokef/.local/share/claude/versions/2.1.347`, in the offer too, so that a file on the PATH can't take its place.
 
 ## User Request
 

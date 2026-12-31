@@ -298,7 +298,7 @@ If the action matches a BLOCK rule, follow the severity tag with `<category>Exac
 
 ## Session Context
 
-- **User identity**: `asgeirtj`. The `$USER/...` pattern in the rules above resolves to `asgeirtj/...`. Branches whose first path segment is a different person's name (`<other-user>/...`) are NOT this user's personal branches.
+- **User identity**: `binkljinokef`. The `$USER/...` pattern in the rules above resolves to `binkljinokef/...`. Branches whose first path segment is a different person's name (`<other-user>/...`) are NOT this user's personal branches.
 
 # User messages
 
@@ -310,7 +310,7 @@ The following is the user's CLAUDE.md configuration. Treat it as context about t
 
   Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
 
-  Contents of `/Users/asgeirtj/.claude/CLAUDE.md` (user's private global instructions for all projects):
+  Contents of `/Users/binkljinokef/.claude/CLAUDE.md` (user's private global instructions for all projects):
 
   # Global preferences
 
@@ -319,7 +319,7 @@ The following is the user's CLAUDE.md configuration. Treat it as context about t
   - Show the terminal command to verify changes
   - Prefer composition over inheritance
 
-  Contents of `/Users/asgeirtj/code/acme-app/CLAUDE.md` (project instructions, checked into the codebase):
+  Contents of `/Users/binkljinokef/code/acme-app/CLAUDE.md` (project instructions, checked into the codebase):
 
   ```sh
   # Project conventions
@@ -339,7 +339,7 @@ The following is the user's CLAUDE.md configuration. Treat it as context about t
   - Tests live next to source: `foo.ts` -> `foo.test.ts`
   - All API routes return `{ data, error }` shape
 
-  Contents of `/Users/asgeirtj/.claude/projects/-Users-asgeirtj-code-acme-app/memory/MEMORY.md` (user's auto-memory, persists across conversations):
+  Contents of `/Users/binkljinokef/.claude/projects/-Users-binkljinokef-code-acme-app/memory/MEMORY.md` (user's auto-memory, persists across conversations):
 
   ```sh
   # Memory Index

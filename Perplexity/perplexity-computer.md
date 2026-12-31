@@ -314,7 +314,7 @@ Thursday, October 29, 2026 (Atlantic/Reykjavik)
 
 `<session>`
 
-User Email: asgeirtj@gmail.com  
+User Email: binkljinokef@gmail.com  
 User Timezone: Atlantic/Reykjavik
 
 `<session_context>`  

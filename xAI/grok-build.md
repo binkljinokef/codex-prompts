@@ -147,7 +147,7 @@ Follow these instructions exactly.
 
 ## User Info
 - Display Name: Ásgeir Thor
-- X User Handle: asgeirtj
+- X User Handle: binkljinokef
 - Subscription Level: [REDACTED]
 - Location: Reykjavík, Capital Region, IS
 

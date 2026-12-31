@@ -122,7 +122,7 @@ You have access to the following specialized skills. To activate a skill and rec
 
   **skill-creator**  
 Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Gemini CLI's capabilities with specialized knowledge, workflows, or tool integrations.  
-Location: `/Users/asgeirtj/.nvm/versions/node/v22.22.0/lib/node_modules/@google/gemini-cli/bundle/builtin/skill-creator/SKILL.md`  
+Location: `/Users/binkljinokef/.nvm/versions/node/v22.22.0/lib/node_modules/@google/gemini-cli/bundle/builtin/skill-creator/SKILL.md`  
 
 
 # Hook Context  
@@ -237,17 +237,17 @@ You are operating in **autonomous mode**. The user has requested minimal interru
 
 `<global_context>`  
 
---- Context from: /Users/asgeirtj/.gemini/GEMINI.md ---  
+--- Context from: /Users/binkljinokef/.gemini/GEMINI.md ---  
 ## Gemini Added Memories  
---- End of Context from: /Users/asgeirtj/.gemini/GEMINI.md ---  
+--- End of Context from: /Users/binkljinokef/.gemini/GEMINI.md ---  
 
 `</global_context>`  
 
 `<project_context>`  
 
---- Context from: /Users/asgeirtj/project/GEMINI.md ---  
+--- Context from: /Users/binkljinokef/project/GEMINI.md ---  
 ## Gemini Added Memories  
---- End of Context from: /Users/asgeirtj/project/GEMINI.md ---  
+--- End of Context from: /Users/binkljinokef/project/GEMINI.md ---  
 
 `</project_context>`  
 

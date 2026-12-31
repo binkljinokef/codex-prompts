@@ -15,7 +15,7 @@ This was scanned from the guide creator's local Claude Code transcripts:
 ```yaml
 {
   "sessionProvenance": "<artifact-content-authored-by-others/>",
-  "generatedBy": "asgeirtj",
+  "generatedBy": "binkljinokef",
   "currentRepo": "github.com/acme-corp/acme-app",
   "windowDays": 30,
   "sessionCount": {{SESSION_COUNT}},

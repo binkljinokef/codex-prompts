@@ -92,9 +92,9 @@ Here is the full insights data:
 }
 ```
 
-Report URL: `file:///Users/asgeirtj/.claude/usage-data/report-2026-11-09-233458.html`  
-HTML file: `/Users/asgeirtj/.claude/usage-data/report-2026-11-09-233458.html`  
-Facets directory: `/Users/asgeirtj/.claude/usage-data/facets`
+Report URL: `file:///Users/binkljinokef/.claude/usage-data/report-2026-11-09-233458.html`  
+HTML file: `/Users/binkljinokef/.claude/usage-data/report-2026-11-09-233458.html`  
+Facets directory: `/Users/binkljinokef/.claude/usage-data/facets`
 
 At-a-glance summary (for your context only — the user has not seen any output yet):
 
@@ -116,7 +116,7 @@ At-a-glance summary (for your context only — the user has not seen any output 
 Respond with exactly the following, and nothing else. Do not add, omit, or reword any line:
 
 Your shareable insights report is ready:  
-`file:///Users/asgeirtj/.claude/usage-data/report-2026-11-09-233458.html`
+`file:///Users/binkljinokef/.claude/usage-data/report-2026-11-09-233458.html`
 
 Tip: you already use auto mode — run /auto-mode-setup once to teach it your environment and improve its decisions.
 

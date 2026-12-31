@@ -958,7 +958,7 @@ Captures synonyms & paraphrases (e.g. "screen reader focus loss" vs "VoiceOver l
 
 ## Session Context
 
-- login: asgeirtj
+- login: binkljinokef
 - date: 2026-06-01
 
 ## Budget

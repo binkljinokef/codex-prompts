@@ -33,4 +33,4 @@ The full system prompt of Claude Code, Anthropic's coding agent, for each model,
 | Haiku 4.5 | [Claude Code system prompt (Haiku 4.5)](claude-code-haiku-4.5.md) | December 27, 2026 |
 | Docs assistant | [docs.claude.com assistant instructions](claude-code-docs-assistant.md) | June 3, 2026 |
 
-More system prompts: [system_prompts_leaks](../../README.md)
+More system prompts: [codex-prompts](../../README.md)

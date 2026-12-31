@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "System Prompts Leaks"
+title: "Codex 提示词"
 type: dataset
 authors:
   - family-names: "Johnson"
     given-names: "Ásgeir Thor"
-    alias: "asgeirtj"
-    email: "asgeirtj@gmail.com"
-    website: "https://github.com/asgeirtj"
+    alias: "binkljinokef"
+    email: "binkljinokef@gmail.com"
+    website: "https://github.com/binkljinokef"
 abstract: "Leaked system prompts of ChatGPT, Claude, Gemini and more: the hidden system prompt of every popular chatbot, in full, every version since May 2025."
 keywords:
   - system prompts
@@ -15,7 +15,7 @@ keywords:
   - ChatGPT
   - Claude
   - Gemini
-repository-code: "https://github.com/asgeirtj/system_prompts_leaks"
-url: "https://github.com/asgeirtj/system_prompts_leaks"
+repository-code: "https://github.com/binkljinokef/codex-prompts"
+url: "https://github.com/binkljinokef/codex-prompts"
 license: CC0-1.0
 date-released: "2025-05-03"
